@@ -2,22 +2,17 @@
   <img src="https://mark.sylphx.com/api/v1/mark/hero.svg?text=sudo+code+without+limits%21&desc=Building+dependency+learning...&type=terminal&color=000917,0000ff&layout=left&animation=rise&font=mono" alt="sudo code without limits!" />
 </p>
 
-## My stats:
-<div align="center">
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar" height="300" />
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar&cardType=langs" height="300" />
-</div>
-<div align="center">
-  <img src="https://mark.sylphx.com/streak.svg?username=JordanLacayoSalazar&theme=github_dark" height="300" />
-</div>
-<div align="center">
-  <img src="https://mark.sylphx.com/trophy.svg?username=JordanLacayoSalazar&theme=github_dark&" height="300" />
-</div>
+## About me
+- I'm a computer engineering student at the Technological Institute of Costa Rica. I'm currently learning!
+- I aspire to be a creative software developer who perseveres in the face of complex challenges.
+- I enjoy innovating, designing, and bringing my ideas to life through useful and engaging solutions.
+- I want to keep learning about new technologies and stay up to date with the latest trends!
+
 <br>
 
-## What I'm currently learning:
+---
 
-### Languages:
+### Languages
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50" title="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="50" title="C++"/>
@@ -29,7 +24,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prolog/prolog-original.svg" width="50" title="Prolog"/>
 </p>
 
-### Tools and frameworks:
+### Tools and frameworks
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="50" title="React"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" width="50" title="NodeJS"/>
@@ -39,3 +34,18 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="50" title="Ubuntu"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" title="Git"/>
 </p>
+
+<br>
+
+## My stats
+<div align="center">
+  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar" height="275" />
+</div>
+<div align="center">
+  <img src="https://mark.sylphx.com/streak.svg?username=JordanLacayoSalazar&theme=github_dark" height="250" />
+  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar&cardType=langs" height="200" />
+</div>
+<div align="center">
+  <img src="https://mark.sylphx.com/trophy.svg?username=JordanLacayoSalazar&theme=github_dark&" height="300" />
+</div>
+<br>
