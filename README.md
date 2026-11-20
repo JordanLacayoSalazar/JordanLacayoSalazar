@@ -6,7 +6,7 @@
 - I'm a computer engineering student at the Technological Institute of Costa Rica. I'm currently learning!
 - I aspire to be a creative software developer who perseveres in the face of complex challenges.
 - I enjoy innovating, designing, and bringing my ideas to life through useful and engaging solutions.
-- I want to keep learning about new technologies and stay up to date with the latest trends!
+- I want to keep learning about new technologies and stay up to date with the latest trends.
 
 <br>
 
@@ -42,10 +42,10 @@
   <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar" height="275" />
 </div>
 <div align="center">
-  <img src="https://mark.sylphx.com/streak.svg?username=JordanLacayoSalazar&theme=github_dark" height="250" />
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar&cardType=langs" height="200" />
+  <img src="https://mark.sylphx.com/trophy.svg?username=JordanLacayoSalazar&theme=github_dark&" height="300" />
 </div>
 <div align="center">
-  <img src="https://mark.sylphx.com/trophy.svg?username=JordanLacayoSalazar&theme=github_dark&" height="300" />
+  <img src="https://mark.sylphx.com/streak.svg?username=JordanLacayoSalazar&theme=github_dark" height="250" />
+  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar&cardType=langs" height="195" />
 </div>
 <br>
