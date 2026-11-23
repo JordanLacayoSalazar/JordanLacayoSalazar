@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mark.sylphx.com/api/v1/mark/hero.svg?text=sudo+code+without+limits%21&desc=Building+dependency+learning...&type=terminal&color=003f83,003f83&layout=left&animation=rise&font=mono" alt="sudo code without limits!" />
+  <img src="https://mark.sylphx.com/api/v1/mark/hero.svg?text=sudo+code+without+limits%21&desc=Building+dependency+learning...&type=terminal&color=024C9C,024C9C&layout=left&animation=rise&font=mono" alt="sudo code without limits!" />
 </p>
 
 ## About me
