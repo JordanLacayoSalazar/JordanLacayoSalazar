@@ -72,6 +72,11 @@
       <sub><strong>Express</strong></sub>
     </td>
     <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="50"/>
+      <br>
+      <sub><strong>Postman</strong></sub>
+    </td>
+    <td align="center" width="100">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" width="50"/>
       <br>
       <sub><strong>NodeJS</strong></sub>
@@ -90,11 +95,6 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50"/>
       <br>
       <sub><strong>Git</strong></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="50"/>
-      <br>
-      <sub><strong>Arduino (Basic)</strong></sub>
     </td>
   </tr>
 </table>
