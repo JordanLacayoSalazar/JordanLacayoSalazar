@@ -103,10 +103,6 @@
 
 ## My stats
 <div align="center">
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar" height="275" />
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=JordanLacayoSalazar&cardType=langs" height="275" />
-</div>
-<div align="center">
   <img src="https://mark.sylphx.com/trophy.svg?username=JordanLacayoSalazar&theme=github_dark&" height="300" />
 </div>
 <div align="center">
