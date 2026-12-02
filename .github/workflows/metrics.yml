@@ -10,7 +10,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@v3.35.0
+      - uses: lowlighter/metrics@3.35.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: JordanLacayoSalazar
