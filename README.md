@@ -102,6 +102,9 @@
 <br>
 
 ## My stats
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+</p>
 <div align="center">
   <img src="https://mark.sylphx.com/trophy.svg?username=JordanLacayoSalazar&theme=github_dark&" height="300" />
 </div>
