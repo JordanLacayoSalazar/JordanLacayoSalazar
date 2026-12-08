@@ -48,6 +48,7 @@ jobs:
           plugin_languages_recent_load: 300 # Usa 300 eventos recientes
           plugin_languages_sections: most-used
           plugin_languages_threshold: 0% # No establecer porcentaje minimo
+          plugin_languages_details: percentage
           
           plugin_lines: yes
           plugin_lines_history_limit: 1 # Historial de 1 año
